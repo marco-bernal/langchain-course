@@ -1,0 +1,20 @@
+[project]
+name = "lanchaincourse"
+version = "0.1.0"
+description = "LangChain Course repository. Showcases how to use LangChain and other libraries for creating RAG and Agentic Applications"
+readme = "README.md"
+authors = [
+    { name = "mab-wilcox", email = "bernal.marco.a.84@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.7.0",
+    "langchain-openrouter>=0.3.0",
+]
+
+[project.scripts]
+lanchaincourse = "lanchaincourse:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
